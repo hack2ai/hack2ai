@@ -1,67 +1,50 @@
 <div align="center">
 
-<img src="./hero.svg?v=5" width="100%" alt="Pankaj Kumar — aspiring AI engineer focused on Generative AI, RAG, AI agents, Python, LangChain, LangGraph, full-stack development, and AI security" />
+<img src="./hero.svg?v=6" width="100%" alt="Pankaj Kumar, AI Engineer and Full Stack Developer building LLM agents, RAG systems and web apps" />
 
 <p>
 <a href="https://github.com/hack2ai"><img src="https://img.shields.io/badge/GitHub-hack2ai-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/pankaj-kumar-ab591a216"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://www.hackerrank.com/profile/pkpankaj4699"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank" alt="HackerRank"/></a>
-<a href="https://leetcode.com/u/pankaj1243/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<img src="https://img.shields.io/badge/Open%20to-AI%20%26%20Full%20Stack%20roles-16a34a?style=for-the-badge" alt="Open to AI and Full Stack roles"/>
 </p>
 
 </div>
 
----
+<!-- Add one email badge here once you pick a single address and use it everywhere:
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> -->
 
-## Profile
+## About
 
-I'm an **aspiring AI Engineer** exploring how Generative AI, retrieval-augmented generation, and agentic workflows can solve practical problems. I'm also interested in building AI applications with security and responsible design in mind.
+B.Tech CSE graduate (9.0 CGPA, 2026) who builds LLM agents, RAG pipelines and the full-stack apps around them.
 
-- **Building:** AI-powered apps, RAG pipelines, and agent-based tools
-- **Exploring:** LangChain, LangGraph, LLM application patterns, and Python
-- **Security interests:** AI Security, Cyber Security, and LLM Security
-- **Development:** Full-stack applications and API-driven systems
+- **AI:** tool-using agents, retrieval-augmented generation, workflow automation
+- **Full stack:** React and Node.js frontends and APIs, PostgreSQL and MongoDB
+- **Looking for:** AI Engineer or Full Stack Developer roles, especially on products with LLM features (India or remote)
 
-<img src="./about-life.svg?v=3" width="100%" alt="Engineering principles: build, secure, and iterate" />
+## Featured projects
 
-## Technical toolkit
-
-<img src="./stack.svg?v=4" width="100%" alt="Skills across Generative AI, RAG, AI agents, Python, LangChain, LangGraph, full-stack development, cyber security, and LLM security" />
-
-## Selected projects
-
-| Project | Overview | Technologies / focus |
+| Project | What it does | Stack |
 |:--|:--|:--|
-| [CyberShield AI](https://github.com/hack2ai/cyber-shield-AI2.2) | AI-assisted phishing and threat analysis | React · TypeScript · Node.js |
-| [AI Visitor Pass](https://github.com/hack2ai/visitor-pass) | Visitor approvals, QR verification, and analytics | React · PostgreSQL · Prisma |
-| [Personal AI Agent](https://github.com/hack2ai/personal-ai-agent-n8n) | Tool-using AI agent and workflow automation | n8n · AI agents |
-| [Online Bookstore](https://github.com/hack2ai/online-bookstore-management-system) | Secure e-commerce and transactional checkout | Java · Spring Boot · MySQL |
+| [Personal AI Agent](https://github.com/hack2ai/personal-ai-agent-n8n) | Tool-using AI agent with workflow automation | n8n · AI agents |
+| [CyberShield AI](https://github.com/hack2ai/cyber-shield-AI2.2) | Multi-modal phishing and threat analysis (NLP, computer vision, URL analysis) | React · TypeScript · Node.js |
+| [AI Visitor Pass](https://github.com/hack2ai/visitor-pass) | Visitor approvals, QR verification and analytics | React · PostgreSQL · Prisma |
 | [Mini Social Media](https://github.com/hack2ai/mini-social-media) | Social platform with posts and notifications | Node.js · MongoDB |
+| [Online Bookstore](https://github.com/hack2ai/online-bookstore-management-system) | E-commerce with transactional checkout | Java · Spring Boot · MySQL |
 | [Advanced Port Scanner](https://github.com/hack2ai/advanced-port-scanner) | Defensive network-security utility | Python · Networking |
 
-## Current focus
+<!-- Add a "Demo" link to each row once a live link or demo video exists. Recruiters click demos first. -->
 
-<img src="./id-dashboard.svg?v=3" width="100%" alt="Current focus: AI engineering, retrieval systems, agent workflows, and AI security" />
+## Tech stack
 
-## GitHub activity
+| | |
+|:--|:--|
+| **AI / LLM** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **Data / Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) |
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=hack2ai&show_icons=true&hide_border=true&bg_color=0a111e&title_color=67e8f9&icon_color=a5b4fc&text_color=e2e8f0&rank_icon=github" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hack2ai&layout=compact&hide_border=true&bg_color=0a111e&title_color=67e8f9&text_color=e2e8f0" height="165" alt="Top programming languages" />
-
-</div>
-
-<div align="center">
-<img src="./profile-3d-contrib/profile-night-view.svg?v=1" width="100%" alt="GitHub contribution city generated by GitHub Actions" />
-</div>
-
----
+## Contribution city
 
 <div align="center">
-
-<img src="./connect.svg?v=2" width="100%" alt="Connect with Pankaj Kumar" />
-
-**Build thoughtfully. Secure by design. Keep learning.**
-
+<img src="./profile-3d-contrib/profile-night-view.svg?v=1" width="100%" alt="3D view of my GitHub contributions, generated by GitHub Actions" />
 </div>
